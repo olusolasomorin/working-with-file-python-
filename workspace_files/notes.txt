@@ -1,0 +1,4 @@
+My to do list:
+ - Revise Python file handling
+ - Practice error handling within a function - Practice JSON & CSV
+ - Build a small project
